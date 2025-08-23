@@ -1,13 +1,15 @@
 import argparse
 
 #importing filters from basic.py
-import utils.basic as basic
+import backend.utils.basic as basic
 
-def process_image(image_path: str, mode: str) -> None:
+def process_image(image_path: str, mode: str, kernel_size: int=0) -> str:
     if mode == "grayscale":
         processed_path = basic.grayscale_image(image_path)
     elif mode == "gaussian_blur":
-        processed_path = basic.gaussian_blur(image_path, 5)
+        processed_path = basic.gaussian_blur(image_path, kernel_size)
+    elif mode == "box_filter":
+        processed_path = basic.box_filter(image_path, kernel_size)
     else:
         raise ValueError("Invalid mode")  
     return processed_path

@@ -1,6 +1,7 @@
 plan.txt
 .env
 .venv
-sample_images/
+images/input/
+images/output/
 *pycache*
 todo.md
