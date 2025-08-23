@@ -1,0 +1,6 @@
+plan.txt
+.env
+.venv
+sample_images/
+*pycache*
+todo.md
